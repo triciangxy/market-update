@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T03:53:00.115593+00:00",
+  "generated_at": "2026-11-30T04:25:05.942650+00:00",
   "themes": {
     "ai": {
       "label": "AI",
@@ -32,43 +32,26 @@
       "label": "Consumer Tech",
       "parent": "tech",
       "color": "#5cd4e3",
-      "count": 14,
+      "count": 18,
       "story_ids": [
-        "ff7714bb5c77",
-        "0792f2bf4510",
-        "1ab30472db1b",
-        "5f8a6453643d",
-        "79a6295ce89d",
-        "4e028aef8205",
-        "1f13dc179f3c",
-        "ff11d5b7f484",
-        "0a907d2a5ddc",
-        "d2aded508294",
-        "e9e46b91ba40",
-        "2fd9e3b674af",
-        "977ffdec2597",
-        "1bf9c0a1b96f"
-      ]
-    },
-    {
-      "id": "us_china",
-      "label": "US-China",
-      "parent": "geopolitics",
-      "color": "#ff9558",
-      "count": 12,
-      "story_ids": [
-        "ed35dac9bb2f",
-        "7254a7ba2042",
-        "e997df765a26",
-        "8a084f66bb24",
-        "923cf8cc8b38",
-        "c58055f1e11a",
-        "d2d4243f58b2",
-        "0ac6a2e6d271",
-        "1c3d278dc64e",
-        "84819ce6a0bc",
-        "106db3c5f89a",
-        "f3c1ce0c19b6"
+        "934bb4b86d2a",
+        "0cadaf9adf78",
+        "6c98896d3ed3",
+        "178b74ac0b7e",
+        "3f4f4db99c66",
+        "052e82dc24fa",
+        "8d8642fd481d",
+        "1c3bf4abed4d",
+        "efbab1df17d2",
+        "e54a32ed3bea",
+        "feeefc10abd3",
+        "a45ac9f7cae2",
+        "b4a4806cdf73",
+        "ddd72c6f002a",
+        "979d4edb76e9",
+        "c24148c00137",
+        "f89bba67d60f",
+        "e71512b3e319"
       ]
     },
     {
@@ -76,48 +59,32 @@
       "label": "Other AI",
       "parent": "ai",
       "color": "#b88aff",
-      "count": 10,
+      "count": 8,
       "story_ids": [
-        "82893622c79c",
-        "2f5315ccae23",
-        "599bc1916279",
-        "dade96daef56",
-        "da8800c2838f",
-        "2ce59d92709e",
-        "423b6b3072b3",
-        "afe55d58a630",
-        "5085fef9d1e2",
-        "0bbb300a7b86"
+        "9e69af7fdc4f",
+        "f518751511cf",
+        "14721c45dba9",
+        "40ff7605e037",
+        "654626c6c114",
+        "c4edce2c84aa",
+        "5238d39ef7fe",
+        "5085fef9d1e2"
       ]
     },
     {
-      "id": "iran_war",
-      "label": "Iran War",
+      "id": "us_china",
+      "label": "US-China",
       "parent": "geopolitics",
       "color": "#ff9558",
       "count": 7,
       "story_ids": [
-        "f476d00380c4",
-        "11b20ec1a56b",
-        "fab79dac1644",
-        "4720ae3fa2d2",
-        "c26ebc4ebc15",
-        "ee9e63a977d0",
-        "f0bd520a7d9a"
-      ]
-    },
-    {
-      "id": "ev_transport",
-      "label": "EVs",
-      "parent": "sustainability",
-      "color": "#4ade80",
-      "count": 5,
-      "story_ids": [
-        "3746bbdf8a42",
-        "0f4f0a882cbf",
-        "9daa3bc938a2",
-        "71a0e9544eaf",
-        "1ec74c0e30b6"
+        "56a37c5e797e",
+        "5d084d368b58",
+        "c92b2f812d9e",
+        "d2d4243f58b2",
+        "1c3d278dc64e",
+        "84819ce6a0bc",
+        "106db3c5f89a"
       ]
     },
     {
@@ -125,12 +92,120 @@
       "label": "Growth & GDP",
       "parent": "macro",
       "color": "#ff6b9d",
-      "count": 4,
+      "count": 7,
       "story_ids": [
-        "b613ff00172d",
+        "b5d1b09e705a",
+        "e080ad20093e",
+        "90fbe9d2ad8e",
+        "5c23ec54095b",
         "dedf0a990d07",
         "683d1bf46865",
         "f93b24333f67"
+      ]
+    },
+    {
+      "id": "rates_other",
+      "label": "Other Credit & Rates",
+      "parent": "rates",
+      "color": "#6fa8ff",
+      "count": 6,
+      "story_ids": [
+        "a350387c6c19",
+        "afb44af81168",
+        "c5c05341b05f",
+        "32d9054efce3",
+        "d6a4c11ff621",
+        "a9c2712a5c09"
+      ]
+    },
+    {
+      "id": "ai_chips",
+      "label": "AI Chips",
+      "parent": "ai",
+      "color": "#b88aff",
+      "count": 5,
+      "story_ids": [
+        "bfa90884f275",
+        "aeceed075299",
+        "d58e78c551e2",
+        "a26189ec8fae",
+        "c14c7b5b5f09"
+      ]
+    },
+    {
+      "id": "iran_war",
+      "label": "Iran War",
+      "parent": "geopolitics",
+      "color": "#ff9558",
+      "count": 4,
+      "story_ids": [
+        "53d5eec7d9ae",
+        "161a10f3298b",
+        "691cc7119515",
+        "5659a4fa5a73"
+      ]
+    },
+    {
+      "id": "elections",
+      "label": "Elections",
+      "parent": "geopolitics",
+      "color": "#ff9558",
+      "count": 4,
+      "story_ids": [
+        "4c5424da96bb",
+        "961331012327",
+        "f50703f2f34d",
+        "e8f175808b2e"
+      ]
+    },
+    {
+      "id": "cyber",
+      "label": "Cyber",
+      "parent": "tech",
+      "color": "#5cd4e3",
+      "count": 4,
+      "story_ids": [
+        "075ad5c23664",
+        "c4281b4863e7",
+        "0e3419fd3eac",
+        "8864c1e6f052"
+      ]
+    },
+    {
+      "id": "ev_transport",
+      "label": "EVs",
+      "parent": "sustainability",
+      "color": "#4ade80",
+      "count": 4,
+      "story_ids": [
+        "3746bbdf8a42",
+        "9daa3bc938a2",
+        "71a0e9544eaf",
+        "1ec74c0e30b6"
+      ]
+    },
+    {
+      "id": "geopolitics_other",
+      "label": "Other Geopolitics",
+      "parent": "geopolitics",
+      "color": "#ff9558",
+      "count": 3,
+      "story_ids": [
+        "b6f19c2ae7cc",
+        "ebb25625cbcb",
+        "f4ddc6ffab31"
+      ]
+    },
+    {
+      "id": "inflation",
+      "label": "Inflation",
+      "parent": "macro",
+      "color": "#ff6b9d",
+      "count": 3,
+      "story_ids": [
+        "83dc5883cfcb",
+        "4696a5925f26",
+        "44b62fa1855f"
       ]
     },
     {
@@ -140,9 +215,9 @@
       "color": "#6fa8ff",
       "count": 3,
       "story_ids": [
-        "8074a363addc",
-        "d117f222d6d9",
-        "11e7f8c9eebe"
+        "257cdd736bd1",
+        "f3cabe8df84e",
+        "543533fd0297"
       ]
     },
     {
@@ -150,10 +225,33 @@
       "label": "Other Macro",
       "parent": "macro",
       "color": "#ff6b9d",
+      "count": 3,
+      "story_ids": [
+        "c918531e040d",
+        "a9b3ba09e383",
+        "07e6c5864866"
+      ]
+    },
+    {
+      "id": "ai_infra",
+      "label": "AI Infra",
+      "parent": "ai",
+      "color": "#b88aff",
       "count": 2,
       "story_ids": [
-        "0cd248a315a9",
-        "a3852f85bae1"
+        "f7f7745af4ce",
+        "0db620081226"
+      ]
+    },
+    {
+      "id": "climate",
+      "label": "Climate Policy",
+      "parent": "sustainability",
+      "color": "#4ade80",
+      "count": 2,
+      "story_ids": [
+        "60257dd35a49",
+        "29465ffaa932"
       ]
     },
     {
@@ -168,69 +266,73 @@
       ]
     },
     {
-      "id": "ai_infra",
-      "label": "AI Infra",
-      "parent": "ai",
-      "color": "#b88aff",
-      "count": 2,
-      "story_ids": [
-        "2564b034e4c5",
-        "e304b5912153"
-      ]
-    },
-    {
-      "id": "rates_other",
-      "label": "Other Credit & Rates",
+      "id": "boj_pboc",
+      "label": "BoJ & PBOC",
       "parent": "rates",
       "color": "#6fa8ff",
-      "count": 2,
+      "count": 1,
       "story_ids": [
-        "be8b8304163b",
-        "bb046bf44364"
+        "a08d703432a0"
       ]
     },
     {
-      "id": "ai_models",
-      "label": "Foundation Models",
-      "parent": "ai",
-      "color": "#b88aff",
-      "count": 2,
+      "id": "tech_other",
+      "label": "Other Tech",
+      "parent": "tech",
+      "color": "#5cd4e3",
+      "count": 1,
       "story_ids": [
-        "78f5c315c4e6",
-        "b37a4fb681cf"
+        "446c20f9aeb6"
       ]
     },
     {
-      "id": "ai_chips",
-      "label": "AI Chips",
-      "parent": "ai",
-      "color": "#b88aff",
-      "count": 2,
+      "id": "fed",
+      "label": "Fed",
+      "parent": "rates",
+      "color": "#6fa8ff",
+      "count": 1,
       "story_ids": [
-        "50b1ba5ef580",
-        "3882725e8be7"
+        "7329d6d913f3"
       ]
     },
     {
-      "id": "inflation",
-      "label": "Inflation",
-      "parent": "macro",
-      "color": "#ff6b9d",
-      "count": 2,
-      "story_ids": [
-        "2832b0c1df7d",
-        "44b62fa1855f"
-      ]
-    },
-    {
-      "id": "geopolitics_other",
-      "label": "Other Geopolitics",
+      "id": "tariffs",
+      "label": "Tariffs & Trade",
       "parent": "geopolitics",
       "color": "#ff9558",
-      "count": 2,
+      "count": 1,
       "story_ids": [
-        "f4ddc6ffab31",
-        "3b651bf5d69a"
+        "1ee3696293f3"
+      ]
+    },
+    {
+      "id": "ecb_boe",
+      "label": "ECB & BoE",
+      "parent": "rates",
+      "color": "#6fa8ff",
+      "count": 1,
+      "story_ids": [
+        "8183de8458e0"
+      ]
+    },
+    {
+      "id": "ukraine_russia",
+      "label": "Ukraine-Russia",
+      "parent": "geopolitics",
+      "color": "#ff9558",
+      "count": 1,
+      "story_ids": [
+        "f9b90a461acc"
+      ]
+    },
+    {
+      "id": "sustainability_other",
+      "label": "Other Sustainability",
+      "parent": "sustainability",
+      "color": "#4ade80",
+      "count": 1,
+      "story_ids": [
+        "1af30e73618d"
       ]
     },
     {
@@ -242,88 +344,138 @@
       "story_ids": [
         "60f107251be7"
       ]
-    },
-    {
-      "id": "cyber",
-      "label": "Cyber",
-      "parent": "tech",
-      "color": "#5cd4e3",
-      "count": 1,
-      "story_ids": [
-        "8864c1e6f052"
-      ]
-    },
-    {
-      "id": "ukraine_russia",
-      "label": "Ukraine-Russia",
-      "parent": "geopolitics",
-      "color": "#ff9558",
-      "count": 1,
-      "story_ids": [
-        "9dfb9df7be87"
-      ]
-    },
-    {
-      "id": "ai_apps",
-      "label": "AI Applications",
-      "parent": "ai",
-      "color": "#b88aff",
-      "count": 1,
-      "story_ids": [
-        "a1032d0513a3"
-      ]
-    },
-    {
-      "id": "tech_other",
-      "label": "Other Tech",
-      "parent": "tech",
-      "color": "#5cd4e3",
-      "count": 1,
-      "story_ids": [
-        "c6e172a0c1b6"
-      ]
-    },
-    {
-      "id": "climate",
-      "label": "Climate Policy",
-      "parent": "sustainability",
-      "color": "#4ade80",
-      "count": 1,
-      "story_ids": [
-        "29465ffaa932"
-      ]
-    },
-    {
-      "id": "sustainability_other",
-      "label": "Other Sustainability",
-      "parent": "sustainability",
-      "color": "#4ade80",
-      "count": 1,
-      "story_ids": [
-        "faf586d57ff3"
-      ]
-    },
-    {
-      "id": "elections",
-      "label": "Elections",
-      "parent": "geopolitics",
-      "color": "#ff9558",
-      "count": 1,
-      "story_ids": [
-        "e8f175808b2e"
-      ]
     }
   ],
   "stories": [
     {
-      "id": "ed35dac9bb2f",
-      "title": "China-friendly candidate clings on to power in Taipei mayoral race",
-      "summary": "The ruling Democratic Progressive Party failed to oust Kuomintang incumbent in blow to Taiwan president’s re-election bid",
-      "link": "https://www.ft.com/content/bba71644-9506-4927-860a-407e9fe9e542?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT World",
-      "pub_iso": "2026-11-29T00:43:34+00:00",
-      "pub_ts": 1795913014.0,
+      "id": "a08d703432a0",
+      "title": "Japan’s 2-Year Bond Sale Sees Weaker Demand as Ueda Signals Hike",
+      "summary": "Japan’s two-year government bond auction on Monday saw weaker demand as risk-off sentiment eased, while Bank of Japan Governor Kazuo Ueda gave further backing to widespread expectations for a December hike.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/japan-s-two-year-bond-sale-demand-weaker-than-12-month-average",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-30T03:39:12+00:00",
+      "pub_ts": 1796009952.0,
+      "theme": "rates",
+      "sub_theme": "boj_pboc",
+      "theme_score": 8,
+      "region": "asia",
+      "impact": 9
+    },
+    {
+      "id": "b6f19c2ae7cc",
+      "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
+      "summary": "North Korean leader Kim Jong Un will pay a state visit to China at the invitation of Chinese President Xi Jinping, according to state media reports.",
+      "link": "https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-30T03:30:44+00:00",
+      "pub_ts": 1796009444.0,
+      "theme": "geopolitics",
+      "sub_theme": null,
+      "theme_score": 8,
+      "region": "asia",
+      "impact": 9
+    },
+    {
+      "id": "f7f7745af4ce",
+      "title": "Nvidia's Huang to Face Congress After Latest Chip Reveal",
+      "summary": "President Donald Trump has reiterated that China should not have access to Nvidia's Blackwell chips, while defending Jensen Huang as a patriot. Meanwhile, lawmakers are seeking answers about the prized chips winding up in Chinese hands. Bloomberg's Minmin Low has the latest. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/nvidia-s-huang-to-face-congress-after-latest-chip-reveal-video",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-30T02:51:32+00:00",
+      "pub_ts": 1796007092.0,
+      "theme": "ai",
+      "sub_theme": "ai_infra",
+      "theme_score": 7,
+      "region": "us",
+      "impact": 9
+    },
+    {
+      "id": "53d5eec7d9ae",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "summary": "Iran's Revolutionary Guard said a third tanker struck a naval mine in the Strait of Hormuz, as shipping traffic remained below prewar levels.",
+      "link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-30T02:34:00+00:00",
+      "pub_ts": 1796006040.0,
+      "theme": "geopolitics",
+      "sub_theme": "iran_war",
+      "theme_score": 8,
+      "region": "us",
+      "impact": 9
+    },
+    {
+      "id": "ebb25625cbcb",
+      "title": "North Korea’s Kim to Visit China for Possible Summit With Xi",
+      "summary": "North Korean leader Kim Jong Un is scheduled to visit China for a potential meeting with President Xi Jinping as early as this week that would contrast their warm ties with a struggle by US President Donald Trump to gain his own summit with Kim.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/north-korea-s-kim-to-visit-china-for-possible-meeting-with-xi",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-30T01:27:11+00:00",
+      "pub_ts": 1796002031.0,
+      "theme": "geopolitics",
+      "sub_theme": null,
+      "theme_score": 10,
+      "region": "us",
+      "impact": 9
+    },
+    {
+      "id": "9e69af7fdc4f",
+      "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+      "summary": "The restrictions, alongside efforts to curb model distillation, could widen the gap between leading U.S. and Chinese AI models through 2027.",
+      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-29T23:03:44+00:00",
+      "pub_ts": 1795993424.0,
+      "theme": "ai",
+      "sub_theme": null,
+      "theme_score": 7,
+      "region": "us",
+      "impact": 9
+    },
+    {
+      "id": "83dc5883cfcb",
+      "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+      "summary": "Ueda pointed out that the producer price index in Japan has remained high at about 7%, due to AI-related demand, high oil prices, and yen depreciation.",
+      "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-30T04:20:43+00:00",
+      "pub_ts": 1796012443.0,
+      "theme": "macro",
+      "sub_theme": "inflation",
+      "theme_score": 5,
+      "region": "asia",
+      "impact": 8
+    },
+    {
+      "id": "446c20f9aeb6",
+      "title": "Beijing’s unprecedented tone on stocks excites investors with hopes of state buyer support",
+      "summary": "China’s state media outlets and investment community hailed a recent State Council meeting that struck an unprecedented tone on the nation’s stock market, as top leaders pledged more boosting measures and acknowledged the role of the so-called national team of state buyers. Xinhua News Agency said in an editorial on Monday that Friday’s cabinet meeting underscored the government’s determination to",
+      "link": "https://www.scmp.com/business/china-business/article/3376237/beijings-unprecedented-tone-stocks-excites-investors-hopes-state-buyer-support",
+      "publisher": "SCMP",
+      "feed": "SCMP Business",
+      "pub_iso": "2026-11-30T04:01:02+00:00",
+      "pub_ts": 1796011262.0,
+      "theme": "tech",
+      "sub_theme": null,
+      "theme_score": 4,
+      "region": "asia",
+      "impact": 8
+    },
+    {
+      "id": "56a37c5e797e",
+      "title": "Taiwan Vote Deals Setback to Xi’s Unification Ambitions",
+      "summary": "Taiwan’s local elections left the island’s China-friendly opposition party on weaker footing, complicating Beijing’s push to bring the self-ruled democracy under its control. China said the results won’t alter the “historical inevitability” of unification with Taiwan. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/taiwan-vote-deals-setback-to-xi-s-unification-ambitions-video",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-30T02:36:19+00:00",
+      "pub_ts": 1796006179.0,
       "theme": "geopolitics",
       "sub_theme": "us_china",
       "theme_score": 5,
@@ -331,404 +483,584 @@
       "impact": 8
     },
     {
-      "id": "ff7714bb5c77",
-      "title": "Malaysia’s Anwar Urges Loke to Resume Transport Duties: The Star",
-      "summary": "Malaysian Prime Minister Anwar Ibrahim said he is urging Anthony Loke to resume his duties as transport minister, weeks after he tendered his resignation, The Star reported.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/malaysia-s-anwar-urges-loke-to-resume-transport-duties-the-star",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-29T02:39:57+00:00",
-      "pub_ts": 1795919997.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 7
+      "id": "b5d1b09e705a",
+      "title": "Why Macau’s gaming tycoon Lawrence Ho bets big on longevity industry",
+      "summary": "Hotel and gaming tycoon Lawrence Ho Yau-lung is doubling down in the longevity industry as an engine of growth for the group’s integrated resort business in Macau and elsewhere in Asia and Europe. Hong Kong-born Ho, who was named one of the world’s youngest billionaires in 2015 by Forbes, is also setting his sights firmly on Southeast Asia, where his family office Black Spade Capital has been expa",
+      "link": "https://www.scmp.com/business/companies/article/3376118/why-macaus-gaming-tycoon-lawrence-ho-bets-big-longevity-industry",
+      "publisher": "SCMP",
+      "feed": "SCMP Business",
+      "pub_iso": "2026-11-30T02:00:14+00:00",
+      "pub_ts": 1796004014.0,
+      "theme": "macro",
+      "sub_theme": "growth_gdp",
+      "theme_score": 5,
+      "region": "eu",
+      "impact": 8
     },
     {
-      "id": "60f107251be7",
-      "title": "China’s green energy trading revolution",
-      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
-      "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "id": "4696a5925f26",
+      "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
+      "summary": "India’s economy is set to deliver another quarter of near-8% growth, extending a run of strong expansion that faces a test from rising interest rates and persistent inflation.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-30T01:00:00+00:00",
+      "pub_ts": 1796000400.0,
+      "theme": "macro",
+      "sub_theme": "inflation",
+      "theme_score": 4,
+      "region": "asia",
+      "impact": 8
+    },
+    {
+      "id": "5d084d368b58",
+      "title": "Taiwan Local Vote Bruises KMT, Clouds 2028 Race Outlook",
+      "summary": "Taiwan’s local elections have left the island’s China-friendly opposition party on weaker footing, complicating Beijing’s push to bring the self-ruled democracy under its control. While voters largely focused on domestic issues such as childcare and road safety rather than relations with China, the results left the KMT without an obvious contender to challenge President Lai Ching-te in 2028. Bloom",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/taiwan-local-vote-bruises-kmt-clouds-2028-race-outlook-video",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-30T00:56:17+00:00",
+      "pub_ts": 1796000177.0,
+      "theme": "geopolitics",
+      "sub_theme": "us_china",
+      "theme_score": 5,
+      "region": "asia",
+      "impact": 8
+    },
+    {
+      "id": "4c5424da96bb",
+      "title": "Spanish rightward shift sets tone for Europe’s election supercycle",
+      "summary": "Rightwing victory in general election will embolden nationalists and conservatives elsewhere in EU",
+      "link": "https://www.ft.com/content/f101d0d7-e80d-4d80-be8c-9eb175ad751a?syn-25a6b1a6=1",
       "publisher": "FT",
       "feed": "FT Home",
-      "pub_iso": "2026-11-29T01:16:40+00:00",
-      "pub_ts": 1795915000.0,
-      "theme": "sustainability",
-      "sub_theme": "renewables",
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 7
-    },
-    {
-      "id": "0cd248a315a9",
-      "title": "Options Show Skepticism in World’s Best Stock Market This Month",
-      "summary": "India’s stock market is roaring back. But beneath the surface, traders are showing signs of caution.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Mkts",
-      "pub_iso": "2026-11-29T01:00:00+00:00",
-      "pub_ts": 1795914000.0,
-      "theme": "macro",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 7
-    },
-    {
-      "id": "0792f2bf4510",
-      "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
-      "summary": "Even in the ever-volatile world of stock markets, few benchmark indexes have soared and crashed within a single year to the extent the Kospi has in 2026.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Mkts",
-      "pub_iso": "2026-11-29T00:00:00+00:00",
-      "pub_ts": 1795910400.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 7
-    },
-    {
-      "id": "1ab30472db1b",
-      "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
-      "summary": "Brazil’s Federal Police arrested a former partner at Banco Master SA as part of its Compliance Zero probe, according to a person familiar with the matter.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Mkts",
-      "pub_iso": "2026-11-28T23:40:22+00:00",
-      "pub_ts": 1795909222.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 7
-    },
-    {
-      "id": "3c2b5dd11875",
-      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-      "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
-      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-28T21:25:53+00:00",
-      "pub_ts": 1795901153.0,
-      "theme": "tech",
-      "sub_theme": "crypto",
+      "pub_iso": "2026-11-30T00:14:52+00:00",
+      "pub_ts": 1795997692.0,
+      "theme": "geopolitics",
+      "sub_theme": "elections",
       "theme_score": 4,
-      "region": "us",
-      "impact": 7
+      "region": "eu",
+      "impact": 8
     },
     {
-      "id": "a3852f85bae1",
-      "title": "Alberta Premier Warns Party to Stem Infighting Over Separatism",
-      "summary": "Alberta Premier Danielle Smith told her party’s members to move on from a failed referendum on separation from Canada and focus on winning next year’s provincial election.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/alberta-premier-warns-party-to-stem-infighting-over-separatism",
+      "id": "60257dd35a49",
+      "title": "Singapore Prosus Spinout Targets $100 Million Debut Fund",
+      "summary": "Sitara Capital, a Singapore-based venture firm founded by former Prosus NV executives, unveiled its debut fund targeting $100 million of capital, a rare bright spot in Southeast Asia’s gloomy fundraising climate.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/singapore-prosus-spinout-targets-100-million-debut-fund",
       "publisher": "Bloomberg",
-      "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-28T19:27:40+00:00",
-      "pub_ts": 1795894060.0,
-      "theme": "macro",
-      "sub_theme": null,
+      "feed": "Bloomberg Tech",
+      "pub_iso": "2026-11-30T00:07:02+00:00",
+      "pub_ts": 1795997222.0,
+      "theme": "sustainability",
+      "sub_theme": "climate",
       "theme_score": 5,
       "region": "us",
-      "impact": 7
+      "impact": 8
     },
     {
-      "id": "c93130d1caa9",
-      "title": "The Russian billionaire with a secret stake in Tether",
-      "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
-      "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Home",
-      "pub_iso": "2026-11-28T17:00:05+00:00",
-      "pub_ts": 1795885205.0,
-      "theme": "tech",
-      "sub_theme": "crypto",
-      "theme_score": 4,
-      "region": "us",
-      "impact": 7
-    },
-    {
-      "id": "2564b034e4c5",
-      "title": "AI data center boom strains construction labor across the U.S.",
-      "summary": "CNBC traveled to Abilene, Texas to see how the AI data center construction boom is impacting the local economy in both positive and negative ways.",
-      "link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-28T14:00:01+00:00",
-      "pub_ts": 1795874401.0,
-      "theme": "ai",
-      "sub_theme": "ai_infra",
-      "theme_score": 7,
-      "region": "us",
-      "impact": 7
-    },
-    {
-      "id": "f476d00380c4",
-      "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
-      "summary": "Israel’s Mansour Abbas, head of the Arab Ra’am party, indicated in a television interview that he sees Hamas as a terrorist organization, amid Gadi Eisenkot’s attempts to form a government and unseat Prime Minister Benjamin Netanyahu.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+      "id": "bfa90884f275",
+      "title": "Amazon’s AI Chip Ambitions Set It on a Course to Compete With Nvidia",
+      "summary": "The cloud-computing giant is gearing up to sell chips to other companies but must persuade them its silicon is good enough.",
+      "link": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia",
       "publisher": "Bloomberg",
-      "feed": "Bloomberg Mkts",
-      "pub_iso": "2026-11-28T21:37:26+00:00",
-      "pub_ts": 1795901846.0,
-      "theme": "geopolitics",
-      "sub_theme": "iran_war",
-      "theme_score": 3,
+      "feed": "Bloomberg Tech",
+      "pub_iso": "2026-11-29T22:00:05+00:00",
+      "pub_ts": 1795989605.0,
+      "theme": "ai",
+      "sub_theme": "ai_chips",
+      "theme_score": 10,
       "region": "us",
-      "impact": 6
+      "impact": 8
     },
     {
-      "id": "5f8a6453643d",
-      "title": "Police target Le Pen aide in probe over judicial leaks",
-      "summary": "French far-right leader has denied involvement in allegations that her party received confidential government information",
-      "link": "https://www.ft.com/content/6c0b80ea-9923-4684-bd69-dfbd37acaed3?syn-25a6b1a6=1",
+      "id": "075ad5c23664",
+      "title": "FirstFT: Far right poised to join Spanish government as Sánchez faces defeat",
+      "summary": "Also in today’s newsletter: Japan’s cyber security crisis and Australia’s PM under pressure after election catastrophe",
+      "link": "https://www.ft.com/content/ab1b019d-3fd2-4e06-a62d-b6dd5959c8ae?syn-25a6b1a6=1",
       "publisher": "FT",
       "feed": "FT World",
-      "pub_iso": "2026-11-28T19:01:25+00:00",
-      "pub_ts": 1795892485.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 6
-    },
-    {
-      "id": "8864c1e6f052",
-      "title": "UK Department for Work and Pensions hit by cyber attack",
-      "summary": "Agency says it has taken most of its online services down while it investigates",
-      "link": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Companies",
-      "pub_iso": "2026-11-28T17:33:49+00:00",
-      "pub_ts": 1795887229.0,
+      "pub_iso": "2026-11-29T21:39:43+00:00",
+      "pub_ts": 1795988383.0,
       "theme": "tech",
       "sub_theme": "cyber",
-      "theme_score": 3,
-      "region": "eu",
-      "impact": 6
-    },
-    {
-      "id": "9dfb9df7be87",
-      "title": "Ukraine Says It Hit Novoshakhtinsk Refinery in Southern Russia",
-      "summary": "Kyiv’s forces attacked the independent Novoshakhtinsk oil refinery in Russia’s southern Rostov region, triggering a fire at the facility, Ukraine’s General Staff said on Telegram.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/ukraine-says-it-hit-novoshakhtinsk-refinery-in-southern-russia",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-28T16:18:32+00:00",
-      "pub_ts": 1795882712.0,
-      "theme": "geopolitics",
-      "sub_theme": "ukraine_russia",
-      "theme_score": 3,
-      "region": "eu",
-      "impact": 6
-    },
-    {
-      "id": "7254a7ba2042",
-      "title": "Taiwan’s DPP Concedes Taipei Race, Gains Key Cities",
-      "summary": "Taiwan’s ruling Democratic Progressive Party conceded defeat in the race to win the Taipei mayoralty from the opposition Kuomintang’s Chiang Wan-an, even as it made significant gains elsewhere on the island in tightly fought local elections. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-28/taiwan-s-dpp-concedes-taipei-race-gains-key-cities-video",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-28T15:41:43+00:00",
-      "pub_ts": 1795880503.0,
-      "theme": "geopolitics",
-      "sub_theme": "us_china",
-      "theme_score": 5,
+      "theme_score": 6,
       "region": "asia",
-      "impact": 6
+      "impact": 8
     },
     {
-      "id": "e997df765a26",
-      "title": "Puma Shen Emerges as DPP Star Despite Defeat in Closely Fought Taipei Election",
-      "summary": "Puma Shen lost his long-shot battle to win Taipei’s mayoral election Saturday, but he gained a following across Taiwan that could mark him out as both a future presidential candidate and as a gadfly for China.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/puma-shen-emerges-as-dpp-star-despite-defeat-in-closely-fought-taipei-election",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-28T14:53:09+00:00",
-      "pub_ts": 1795877589.0,
-      "theme": "geopolitics",
-      "sub_theme": "us_china",
-      "theme_score": 5,
-      "region": "asia",
-      "impact": 6
-    },
-    {
-      "id": "11b20ec1a56b",
-      "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-      "summary": "Oil prices have sold off in November as investors see a recovery in Middle East exports leading to surpluses for the first time since the war began.",
-      "link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-28T14:34:51+00:00",
-      "pub_ts": 1795876491.0,
-      "theme": "geopolitics",
-      "sub_theme": "iran_war",
-      "theme_score": 5,
-      "region": "us",
-      "impact": 6
-    },
-    {
-      "id": "fab79dac1644",
-      "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-      "summary": "Centcom denied a claim by the head of Iran's navy that his country's forces struck the USS Abraham Lincoln aircraft carrier on the first day of the war.",
-      "link": "https://www.cnbc.com/2026/11/28/centcom-iran-abraham-lincoln-hormuz-tanker-claims.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-28T14:06:43+00:00",
-      "pub_ts": 1795874803.0,
-      "theme": "geopolitics",
-      "sub_theme": "iran_war",
-      "theme_score": 5,
-      "region": "us",
-      "impact": 6
-    },
-    {
-      "id": "4720ae3fa2d2",
-      "title": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-      "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months",
-      "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+      "id": "c4281b4863e7",
+      "title": "Japanese companies hit by surge in cyber attacks",
+      "summary": "Hundreds of AI-enhanced data breaches take popular apps and websites offline as per capita rate eclipses US",
+      "link": "https://www.ft.com/content/5928d2f1-b351-420e-a871-ec6f178ed084?syn-25a6b1a6=1",
       "publisher": "FT",
-      "feed": "FT Home",
-      "pub_iso": "2026-11-28T05:00:41+00:00",
-      "pub_ts": 1795842041.0,
-      "theme": "geopolitics",
-      "sub_theme": "iran_war",
+      "feed": "FT Companies",
+      "pub_iso": "2026-11-29T21:00:03+00:00",
+      "pub_ts": 1795986003.0,
+      "theme": "tech",
+      "sub_theme": "cyber",
       "theme_score": 6,
       "region": "us",
-      "impact": 6
+      "impact": 8
     },
     {
-      "id": "8074a363addc",
-      "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-      "summary": "After the Education Department cut his PSLF count, Nicholas Yund fought to restore it, documenting his payments and seeking help from lawmakers.",
-      "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-28T14:34:57+00:00",
-      "pub_ts": 1795876497.0,
-      "theme": "rates",
-      "sub_theme": "credit",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 5
-    },
-    {
-      "id": "8a084f66bb24",
-      "title": "Taiwan Voters Back Nuclear Revival in Referendum to End Phaseout",
-      "summary": "Taiwan voters backed an end to the island’s “nuclear-free” status, bolstering efforts to return atomic power to the chip-making hub to meet surging electricity demand and ease its reliance on imported fuels.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-voters-back-nuclear-revival-in-referendum-to-end-phaseout",
+      "id": "7329d6d913f3",
+      "title": "Bond Traders Eye Jobs Data for Clues on Fed’s Rate-Hike Path",
+      "summary": "Bond traders are looking to this week’s employment report for guidance on how much further the Federal Reserve is likely to raise interest rates.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/bond-traders-look-to-jobs-data-for-clues-on-fed-s-rate-hike-path",
       "publisher": "Bloomberg",
-      "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-28T14:13:23+00:00",
-      "pub_ts": 1795875203.0,
-      "theme": "geopolitics",
-      "sub_theme": "us_china",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-29T20:00:00+00:00",
+      "pub_ts": 1795982400.0,
+      "theme": "rates",
+      "sub_theme": "fed",
+      "theme_score": 8,
+      "region": "us",
+      "impact": 8
+    },
+    {
+      "id": "aeceed075299",
+      "title": "Nvidia’s governance back in spotlight as Huang heads to Washington",
+      "summary": "Chipmaker’s CEO subject of Senate hearings, BBC boss questioned by MPs, US jobs update",
+      "link": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT World",
+      "pub_iso": "2026-11-29T18:15:03+00:00",
+      "pub_ts": 1795976103.0,
+      "theme": "ai",
+      "sub_theme": "ai_chips",
+      "theme_score": 7,
+      "region": "us",
+      "impact": 8
+    },
+    {
+      "id": "d58e78c551e2",
+      "title": "Huang’s Nvidia Comeback Tour Takes Him to a Hostile Congress",
+      "summary": "After a warm welcome from many Nvidia Corp. employees last week, reinstated Chief Executive Officer Jensen Huang now faces a more demanding audience: members of Congress concerned about Chinese espionage and chip smuggling.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/huang-s-nvidia-comeback-tour-takes-him-to-a-hostile-congress",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Tech",
+      "pub_iso": "2026-11-29T18:00:00+00:00",
+      "pub_ts": 1795975200.0,
+      "theme": "ai",
+      "sub_theme": "ai_chips",
+      "theme_score": 7,
+      "region": "asia",
+      "impact": 8
+    },
+    {
+      "id": "a350387c6c19",
+      "title": "How Hong Kong helps multigenerational families create a structured family office for the future",
+      "summary": "[The content of this article has been produced by our advertising partner.] For families who have created significant wealth, succession is rarely a matter of transferring assets alone. It is also about carrying forward a founder’s values, purpose and entrepreneurial instinct, while giving the next generation the structure and confidence to lead in a changing world. This makes the family office in",
+      "link": "https://www.scmp.com/presented/business/topics/growing-family-offices-hong-kong/article/3375188/how-hong-kong-helps-multigenerational-families-create-structured-family-office-future",
+      "publisher": "SCMP",
+      "feed": "SCMP Business",
+      "pub_iso": "2026-11-30T04:00:13+00:00",
+      "pub_ts": 1796011213.0,
+      "theme": "rates",
+      "sub_theme": null,
       "theme_score": 3,
       "region": "asia",
-      "impact": 5
+      "impact": 7
     },
     {
-      "id": "d117f222d6d9",
-      "title": "Travel Demand Holds Despite Higher Prices",
-      "summary": "Travelers are heading into 2027 facing higher airfares and hotel rates, as strong demand boosts cruises and changing travel patterns put pressure on theme parks. On Bloomberg This Weekend, senior credit analyst of Bloomberg Intelligence Jody Lurie and aviation and travel correspondent at Flighty Katie Mastro tell hosts Christina Ruffini and Lisa Mateo why consumers are still prioritizing travel de",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
+      "id": "f518751511cf",
+      "title": "Tech stocks climb as South Korea readies $15bn backstop fund",
+      "summary": "Gains spurred by renewed optimism over AI trades followed a rebound in US shares on Friday",
+      "link": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Home",
+      "pub_iso": "2026-11-30T03:14:50+00:00",
+      "pub_ts": 1796008490.0,
+      "theme": "ai",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "934bb4b86d2a",
+      "title": "Blackstone Said to Near ShyaHsin Sale to CPE at $1 Billion Value",
+      "summary": "Asian private equity firm CPE is nearing a deal to buy Blackstone Inc.-backed ShyaHsin Packaging, according to people familiar with the situation.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/blackstone-said-to-near-shyahsin-sale-to-cpe-at-1-billion-value",
       "publisher": "Bloomberg",
       "feed": "Bloomberg Mkts",
-      "pub_iso": "2026-11-28T14:08:59+00:00",
-      "pub_ts": 1795874939.0,
+      "pub_iso": "2026-11-30T03:10:12+00:00",
+      "pub_ts": 1796008212.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "14721c45dba9",
+      "title": "Nifty Bulls Hedge Bets as India Rate Hike, AI Trade Revival Risks Loom",
+      "summary": "The Nifty and India’s volatility index have been rising together more closely than at any time since December 2023.",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-11-30/nifty-bulls-hedge-bets-as-india-rate-hike-ai-trade-revival-risks-loom",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-30T02:36:35+00:00",
+      "pub_ts": 1796006195.0,
+      "theme": "ai",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "asia",
+      "impact": 7
+    },
+    {
+      "id": "afb44af81168",
+      "title": "RBI’s Rate Decision Key Test for Indian Stock Market and Rupee",
+      "summary": "India’s rupee is now Asia’s best-performing currency. But this week brings an important test: the RBI’s monetary policy decision. Here’s what Bloomberg's Abhishek Vishnoi is watching in the markets this week. (Source: Bloomberg)",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/rbi-s-rate-decision-key-test-for-indian-market-and-rupee-video",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-30T02:24:23+00:00",
+      "pub_ts": 1796005463.0,
+      "theme": "rates",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "asia",
+      "impact": 7
+    },
+    {
+      "id": "0cadaf9adf78",
+      "title": "Philippines’ Rodrigo Duterte ICC Trial Begins Over Drug War Killings",
+      "summary": "Former Philippine President Rodrigo Duterte is set to go on trial for alleged crimes against humanity at the International Criminal Court on Monday, in a landmark case that will make him the first former Asian leader to face the tribunal.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/philippines-rodrigo-duterte-icc-trial-begins-over-drug-war-killings",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-30T01:48:17+00:00",
+      "pub_ts": 1796003297.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "6c98896d3ed3",
+      "title": "India’s Little-Known Funds Score Big With Old Economy Stock Bets",
+      "summary": "Smaller mutual funds are beating their bigger rivals in India this year, with managers finding winners beyond the country’s largest companies.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/small-mutual-funds-outshine-in-india-with-winning-niche-bets",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-30T01:45:20+00:00",
+      "pub_ts": 1796003120.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "asia",
+      "impact": 7
+    },
+    {
+      "id": "257cdd736bd1",
+      "title": "China’s Factory Activity Extends Decline as Slowdown Spreads",
+      "summary": "China’s factory activity contracted for the second straight month, a sign that a broader slowdown in the economy is becoming entrenched.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-30T01:34:38+00:00",
+      "pub_ts": 1796002478.0,
       "theme": "rates",
       "sub_theme": "credit",
       "theme_score": 3,
-      "region": "us",
-      "impact": 5
+      "region": "asia",
+      "impact": 7
     },
     {
-      "id": "82893622c79c",
-      "title": "Higher Prices Test Holiday Shoppers",
-      "summary": "Holiday sales are expected to rise this season, but inflation means shoppers may be spending more without bringing home more goods, while value and convenience remain key drivers. On Bloomberg This Weekend, Bloomberg Intelligence Senior Retail Analyst Poonam Goyal tells hosts David Gura and Christina Ruffini how AI is reshaping shopping and helping consumers search for products, track prices and f",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Mkts",
-      "pub_iso": "2026-11-28T13:04:58+00:00",
-      "pub_ts": 1795871098.0,
-      "theme": "ai",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "us",
-      "impact": 5
-    },
-    {
-      "id": "be8b8304163b",
-      "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-      "summary": "Many Americans use a smartwatch or fitness tracker to collect their health data, and doctors say the devices are increasingly becoming part of annual checkups.",
-      "link": "https://www.cnbc.com/make-it/2026/11/28/wearable-health-trackers-doctors.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-28T13:00:02+00:00",
-      "pub_ts": 1795870802.0,
-      "theme": "rates",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "us",
-      "impact": 5
-    },
-    {
-      "id": "a1032d0513a3",
-      "title": "Walmart Leans on Value and AI for Holidays",
-      "summary": "Walmart says shoppers remain resilient but are being thoughtful about holiday spending, seeking value on everything from meals and toys to fashion and beauty. On Bloomberg This Weekend, Walmart Chief Merchandising Officer Julie Barber tells host Lisa Mateo how the retailer is using its Sparky AI assistant to help customers research gifts, plan meals and shop more conveniently. (Source: Bloomberg)",
-      "link": "https://www.bloomberg.com/news/videos/2026-11-28/walmart-leans-on-value-and-ai-for-holidays-video",
+      "id": "e080ad20093e",
+      "title": "Record Dangote Refinery IPO Offers Blueprint for Africa Listings",
+      "summary": "The listing of billionaire Aliko Dangote’s mega oil refinery on Tuesday is set to provide a template for companies seeking to tap the continent’s wealth to finance growth.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/record-dangote-refinery-ipo-offers-blueprint-for-africa-listings",
       "publisher": "Bloomberg",
       "feed": "Bloomberg Tech",
-      "pub_iso": "2026-11-28T12:53:54+00:00",
-      "pub_ts": 1795870434.0,
-      "theme": "ai",
-      "sub_theme": "ai_apps",
+      "pub_iso": "2026-11-30T01:30:00+00:00",
+      "pub_ts": 1796002200.0,
+      "theme": "macro",
+      "sub_theme": "growth_gdp",
       "theme_score": 3,
       "region": "us",
-      "impact": 5
+      "impact": 7
     },
     {
-      "id": "bb046bf44364",
-      "title": "Musk Says Google Interested in Renting More Compute from SpaceX",
-      "summary": "Alphabet Inc.’s Google has expressed interest in renting more computing capacity from SpaceX, Elon Musk said on social media early Saturday without elaborating.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/musk-says-google-interested-in-renting-more-compute-from-spacex",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Tech",
-      "pub_iso": "2026-11-28T12:41:48+00:00",
-      "pub_ts": 1795869708.0,
-      "theme": "rates",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "us",
-      "impact": 5
-    },
-    {
-      "id": "79a6295ce89d",
-      "title": "Argentina Loses Bid to Halt UK Oil Activity Off Falklands",
-      "summary": "A United Nations-backed court rejected a request by Argentina to halt a UK oil project near the Falkland Islands, dealing a setback to President Javier Milei in an escalated dispute over the drilling plans.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/argentina-fails-in-bid-to-halt-uk-oil-activity-near-falklands",
+      "id": "178b74ac0b7e",
+      "title": "Spain's People's Party Declares Election Victory",
+      "summary": "Alberto Núñez Feijóo is set to lead a new government in Spain after his conservative People’s Party and the far-right Vox delivered a defeat to Prime Minister Pedro Sánchez. On track to win 186 seats with over 90% of votes counted, the two parties haven’t formally agreed to govern together, but have said they’re open to forming a coalition. Bloomberg's Rosalind Mathieson has more. (Source: Bloombe",
+      "link": "https://www.bloomberg.com/news/videos/2026-11-30/spain-s-people-s-party-declares-election-victory-video",
       "publisher": "Bloomberg",
       "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-28T12:25:02+00:00",
-      "pub_ts": 1795868702.0,
+      "pub_iso": "2026-11-30T01:11:07+00:00",
+      "pub_ts": 1796001067.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "3f4f4db99c66",
+      "title": "Spain’s far right wins chance to govern as Sánchez is defeated",
+      "summary": "Populist Vox and conservative People’s Party secure parliamentary majority in election that ends eight years of Socialist rule",
+      "link": "https://www.ft.com/content/4d9460a0-1c97-4ee4-9785-5375c8b4d70d?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Home",
+      "pub_iso": "2026-11-30T00:47:39+00:00",
+      "pub_ts": 1795999659.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "90fbe9d2ad8e",
+      "title": "UK homes set to become most affordable in 25 years",
+      "summary": "Ratio between house prices and disposable income on track to fall to lowest level since 2002 amid weak value growth, says Zoopla",
+      "link": "https://www.ft.com/content/384a92f4-454a-4ec7-8bf5-36fd90277103?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT World",
+      "pub_iso": "2026-11-30T00:01:04+00:00",
+      "pub_ts": 1795996864.0,
+      "theme": "macro",
+      "sub_theme": "growth_gdp",
+      "theme_score": 3,
+      "region": "eu",
+      "impact": 7
+    },
+    {
+      "id": "c918531e040d",
+      "title": "UK government to unveil plans for more vocational GCSEs in curriculum overhaul",
+      "summary": "Reforms to put practical skills on equal footing with academic subjects draw criticism of ‘dumbing down’",
+      "link": "https://www.ft.com/content/d8c8e2d4-2181-480e-85ed-55ec1e6a7e04?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT World",
+      "pub_iso": "2026-11-30T00:01:04+00:00",
+      "pub_ts": 1795996864.0,
+      "theme": "macro",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "eu",
+      "impact": 7
+    },
+    {
+      "id": "052e82dc24fa",
+      "title": "Service Charge Bills for London Flats Top £3,000 for First Time",
+      "summary": "Service charges on London apartments rose 5.4% in 2026, according to data from real estate agent Hamptons, topping £3,000 ($3,930) a year on average for the first time.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-30/service-charge-bills-for-london-flats-top-3-000-for-first-time",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-30T00:01:00+00:00",
+      "pub_ts": 1795996860.0,
       "theme": "tech",
       "sub_theme": "consumer_tech",
       "theme_score": 3,
       "region": "eu",
+      "impact": 7
+    },
+    {
+      "id": "c5c05341b05f",
+      "title": "Gold Edges Higher as Risk Appetite Recovers Before US Jobs Data",
+      "summary": "Gold edged higher as a revival in risk sentiment eased liquidity pressures ahead of a slate of US jobs data that will shape interest rate expectations.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/gold-advances-as-risk-appetite-recovers-ahead-of-us-jobs-data",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-29T23:58:25+00:00",
+      "pub_ts": 1795996705.0,
+      "theme": "rates",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "161a10f3298b",
+      "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+      "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
+      "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-29T23:43:42+00:00",
+      "pub_ts": 1795995822.0,
+      "theme": "geopolitics",
+      "sub_theme": "iran_war",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "8d8642fd481d",
+      "title": "Spanish Conservatives Win and Look to Govern With Far-Right Vox",
+      "summary": "Alberto Núñez Feijóo is set to lead a new government in Spain after his conservative People’s Party and the far-right Vox delivered a resounding defeat to Prime Minister Pedro Sánchez and his Socialists.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/spanish-conservatives-win-and-look-to-govern-with-far-right-vox",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-29T23:18:27+00:00",
+      "pub_ts": 1795994307.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "32d9054efce3",
+      "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+      "summary": "The Philippine peso may weaken beyond its all-time low in coming months as a slowing economy limits the central bank’s scope to raise interest rates, according to analysts.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-peso-support-from-rate-hikes-is-fading-analysts-say",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-29T23:00:00+00:00",
+      "pub_ts": 1795993200.0,
+      "theme": "rates",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "1c3bf4abed4d",
+      "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+      "summary": "Thailand’s central bank plans to lower interest-rate caps on some loan products next year as part of a broader push to tackle household debt and strengthen oversight of non-bank lenders, Governor Vitai Ratanakorn said.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-29T23:00:00+00:00",
+      "pub_ts": 1795993200.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "efbab1df17d2",
+      "title": "Hong Kong’s Bear Turn Leaves Mega Stock Listings Under Water",
+      "summary": "A long slump in Hong Kong shares is casting a shadow over the city’s biggest wave of stock listings in six years, with most of its largest deals now well below their offer price.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/hong-kong-s-bear-turn-leaves-mega-stock-listings-under-water",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Tech",
+      "pub_iso": "2026-11-29T23:00:00+00:00",
+      "pub_ts": 1795993200.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "asia",
+      "impact": 7
+    },
+    {
+      "id": "0db620081226",
+      "title": "Microchip Technology to Spin Off, List Data Center-Focused Unit",
+      "summary": "Microchip Technology Inc. said Sunday it will spin off its data center-focused business unit as a separate, publicly traded company.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Mkts",
+      "pub_iso": "2026-11-29T22:01:23+00:00",
+      "pub_ts": 1795989683.0,
+      "theme": "ai",
+      "sub_theme": "ai_infra",
+      "theme_score": 4,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "961331012327",
+      "title": "Spanish Right-Wing Bloc Set to Win Majority in General Election",
+      "summary": "A right-wing bloc is poised to win a narrow majority of seats in Spain’s snap election, according to an initial poll released Sunday, indicating a likely end to Socialist Pedro Sánchez’s eight-year run as prime minister.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/spanish-right-wing-bloc-set-to-win-majority-in-general-election",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-29T19:02:47+00:00",
+      "pub_ts": 1795978967.0,
+      "theme": "geopolitics",
+      "sub_theme": "elections",
+      "theme_score": 4,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "a26189ec8fae",
+      "title": "Mainland Chinese chip packager Xinde banks on US curbs, AI boom to narrow Taiwan tech gap",
+      "summary": "Fresh off a strong Hong Kong trading debut, mainland Chinese chip packaging specialist Xinde Semiconductor is betting that tightening US export controls and booming artificial intelligence hardware demand will help it close the technological gap with Taiwanese market leaders. Xinde’s shares surged more than 28 per cent on their first day of trading earlier this month, making it the first pure-play",
+      "link": "https://www.scmp.com/tech/tech-war/article/3376050/mainland-chinese-chip-packager-xinde-banks-us-curbs-ai-boom-narrow-taiwan-tech-gap",
+      "publisher": "SCMP",
+      "feed": "SCMP Business",
+      "pub_iso": "2026-11-29T13:00:11+00:00",
+      "pub_ts": 1795957211.0,
+      "theme": "ai",
+      "sub_theme": "ai_chips",
+      "theme_score": 9,
+      "region": "us",
+      "impact": 7
+    },
+    {
+      "id": "c14c7b5b5f09",
+      "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "link": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-29T21:37:56+00:00",
+      "pub_ts": 1795988276.0,
+      "theme": "ai",
+      "sub_theme": "ai_chips",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 6
+    },
+    {
+      "id": "691cc7119515",
+      "title": "Israel to Allow First Foreign Peacekeepers to Deploy in Gaza",
+      "summary": "Israel will admit a first contingent of the International Stabilization Force to Gaza, the Foreign Ministry in Jerusalem said Sunday, a move that followed pressure to unblock progress in US President Donald Trump’s peace plan.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/israel-to-allow-first-foreign-peacekeepers-to-operate-in-gaza",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-29T20:04:13+00:00",
+      "pub_ts": 1795982653.0,
+      "theme": "geopolitics",
+      "sub_theme": "iran_war",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 6
+    },
+    {
+      "id": "e54a32ed3bea",
+      "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+      "summary": "Netflix has narrowed its gaming push to four areas as it seeks stronger engagement, retention and a clearer payoff from games.",
+      "link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-29T13:00:01+00:00",
+      "pub_ts": 1795957201.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 4,
+      "region": "us",
+      "impact": 6
+    },
+    {
+      "id": "feeefc10abd3",
+      "title": "US corn farmers’ push for ethanol ‘lifeline’ rankles oil refiners",
+      "summary": "Growers urge Congress to approve year-round sales of E15 as producers struggle to cover farm input costs",
+      "link": "https://www.ft.com/content/1b1d3763-be97-4cd1-9766-53362d12d30c?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Markets",
+      "pub_iso": "2026-11-29T16:00:02+00:00",
+      "pub_ts": 1795968002.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
       "impact": 5
     },
     {
-      "id": "c26ebc4ebc15",
-      "title": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
-      "summary": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
-      "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
+      "id": "5659a4fa5a73",
+      "title": "No breakthrough in Israel unity government talks",
+      "summary": "Benjamin Netanyahu and Gadi Eisenkot reach no agreement at meeting on Sunday as rival parties battle to cobble together a parliamentary majority",
+      "link": "https://www.ft.com/content/1931a57e-1696-4f69-b118-5d42c5a0a840?syn-25a6b1a6=1",
       "publisher": "FT",
-      "feed": "FT Home",
-      "pub_iso": "2026-11-28T10:14:12+00:00",
-      "pub_ts": 1795860852.0,
+      "feed": "FT World",
+      "pub_iso": "2026-11-29T15:46:19+00:00",
+      "pub_ts": 1795967179.0,
       "theme": "geopolitics",
       "sub_theme": "iran_war",
       "theme_score": 3,
@@ -736,48 +1068,153 @@
       "impact": 5
     },
     {
-      "id": "c6e172a0c1b6",
-      "title": "Millions of pension scheme members eye growing UK plan surpluses",
-      "summary": "Defined benefit scheme trustees to be given new options",
-      "link": "https://www.ft.com/content/f1249918-b0f0-4db4-96f1-549fe94b51cd?syn-25a6b1a6=1",
+      "id": "1ee3696293f3",
+      "title": "US to Tighten Controls If Chips Reached China, Hassett Says",
+      "summary": "US export controls on high-end semiconductors will be “tightened up” if it’s confirmed that some of the most advanced chips have landed in Chinese hands, one of President Donald Trump’s economic advisers said.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/us-to-tighten-controls-if-chips-reached-china-hassett-says",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-29T15:14:50+00:00",
+      "pub_ts": 1795965290.0,
+      "theme": "geopolitics",
+      "sub_theme": "tariffs",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 5
+    },
+    {
+      "id": "a45ac9f7cae2",
+      "title": "Polls close in Spain as far right edges towards power",
+      "summary": "Vox party likely to emerge as the junior partner in a People’s Party-led government",
+      "link": "https://www.ft.com/content/f795cbde-b564-4956-a537-cbef747bd0e8?syn-25a6b1a6=1",
       "publisher": "FT",
-      "feed": "FT Companies",
-      "pub_iso": "2026-11-28T05:00:25+00:00",
-      "pub_ts": 1795842025.0,
+      "feed": "FT World",
+      "pub_iso": "2026-11-29T13:09:03+00:00",
+      "pub_ts": 1795957743.0,
       "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 5
+    },
+    {
+      "id": "b4a4806cdf73",
+      "title": "Europe needs to learn to choose greed over fear",
+      "summary": "Both China and the US demonstrate how eminently possible it is to break new ground in industry and technology",
+      "link": "https://www.ft.com/content/99ba356f-6c2f-4459-bf63-a413af583214?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Home",
+      "pub_iso": "2026-11-29T13:00:00+00:00",
+      "pub_ts": 1795957200.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 5
+    },
+    {
+      "id": "8183de8458e0",
+      "title": "The new ECB team could quickly be tested",
+      "summary": "Pablo Hernández de Cos and his colleagues have no time to be complacent",
+      "link": "https://www.ft.com/content/e65fbe02-e7ec-452b-b0b4-85ae60abd064?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT World",
+      "pub_iso": "2026-11-29T12:11:05+00:00",
+      "pub_ts": 1795954265.0,
+      "theme": "rates",
+      "sub_theme": "ecb_boe",
+      "theme_score": 3,
+      "region": "eu",
+      "impact": 5
+    },
+    {
+      "id": "d6a4c11ff621",
+      "title": "Will US jobs data ease calls for higher interest rates?",
+      "summary": "Market Questions is the FT’s guide to the week ahead",
+      "link": "https://www.ft.com/content/567a3d79-2502-4cd3-8e28-5d57f2841261?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT World",
+      "pub_iso": "2026-11-29T12:00:00+00:00",
+      "pub_ts": 1795953600.0,
+      "theme": "rates",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "us",
+      "impact": 5
+    },
+    {
+      "id": "f50703f2f34d",
+      "title": "Swiss Voters Back Easier Arms Exports in Latest Neutrality Shift",
+      "summary": "Swiss voters backed an easing of weapons-export restrictions, handing the country’s arms manufacturers a victory after they argued that broader access to foreign markets was essential to keep production in Switzerland.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/swiss-voters-back-easier-weapons-exports-in-win-for-arms-makers",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Pol",
+      "pub_iso": "2026-11-29T11:22:27+00:00",
+      "pub_ts": 1795951347.0,
+      "theme": "geopolitics",
+      "sub_theme": "elections",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 5
+    },
+    {
+      "id": "ddd72c6f002a",
+      "title": "China’s corporate scions are concentrated in Hong Kong and Shenzhen: report",
+      "summary": "Hong Kong and Shenzhen are the most popular bases for China’s next generation of corporate leaders, according to a new report on the vast succession wave that is about to hit the country’s private sector. The report by AXA and Hurun China, released on Sunday, lists 150 corporate scions working inside family businesses in China and helping to create new value for those companies. Hong Kong and Shen",
+      "link": "https://www.scmp.com/business/companies/article/3376188/chinas-corporate-scions-are-concentrated-hong-kong-and-shenzhen-report",
+      "publisher": "SCMP",
+      "feed": "SCMP Business",
+      "pub_iso": "2026-11-29T10:48:43+00:00",
+      "pub_ts": 1795949323.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "asia",
+      "impact": 5
+    },
+    {
+      "id": "979d4edb76e9",
+      "title": "UK Streaming Services Viewers to Pay BBC License Fee, Times Says",
+      "summary": "UK viewers of streaming services including Netflix and Amazon Prime Video will have to pay the BBC license fee under plans to reform the way the public service broadcaster is funded, the Sunday Times reported.",
+      "link": "https://www.bloomberg.com/news/articles/2026-11-29/uk-streaming-services-viewers-to-pay-bbc-license-fee-times-says",
+      "publisher": "Bloomberg",
+      "feed": "Bloomberg Tech",
+      "pub_iso": "2026-11-29T09:06:56+00:00",
+      "pub_ts": 1795943216.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 4,
+      "region": "eu",
+      "impact": 5
+    },
+    {
+      "id": "a9b3ba09e383",
+      "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+      "summary": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+      "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "publisher": "BBC",
+      "feed": "BBC Business",
+      "pub_iso": "2026-11-29T08:54:20+00:00",
+      "pub_ts": 1795942460.0,
+      "theme": "macro",
       "sub_theme": null,
       "theme_score": 4,
       "region": "eu",
       "impact": 5
     },
     {
-      "id": "78f5c315c4e6",
-      "title": "OpenAI countersues Apple for stealing trade secrets",
-      "summary": "The ChatGPT maker also accuses the tech giant of ‘coercing and threatening’ suppliers who work with both companies, as legal battle escalates",
-      "link": "https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Companies",
-      "pub_iso": "2026-11-27T23:00:08+00:00",
-      "pub_ts": 1795820408.0,
-      "theme": "ai",
-      "sub_theme": "ai_models",
-      "theme_score": 8,
-      "region": "us",
-      "impact": 5
-    },
-    {
-      "id": "b37a4fb681cf",
-      "title": "AI shopping agents are having a moment, but Amazon and a growing number of sites threaten to stunt their growth",
-      "summary": "AI shopping agents from OpenAI, Meta, Google and Instinct promise to help users shop, but they're hitting roadblocks at Amazon and other retailers.",
-      "link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-27T16:43:14+00:00",
-      "pub_ts": 1795797794.0,
-      "theme": "ai",
-      "sub_theme": "ai_models",
-      "theme_score": 8,
-      "region": "us",
+      "id": "0e3419fd3eac",
+      "title": "Nuclear power plants in Japan face risk of data breaches",
+      "summary": "",
+      "link": "https://asia.nikkei.com/spotlight/cybersecurity/nuclear-power-plants-in-japan-face-risk-of-data-breaches",
+      "publisher": "Nikkei Asia",
+      "feed": "Nikkei Asia",
+      "pub_iso": null,
+      "pub_ts": 0,
+      "theme": "tech",
+      "sub_theme": "cyber",
+      "theme_score": 6,
+      "region": "asia",
       "impact": 5
     },
     {
@@ -796,44 +1233,14 @@
       "impact": 5
     },
     {
-      "id": "e304b5912153",
-      "title": "Japan's JERA aims to build data centers for Anthropic, other AI players near power plants",
-      "summary": "",
-      "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/japan-s-jera-aims-to-build-data-centers-for-anthropic-other-ai-players-near-power-plants",
-      "publisher": "Nikkei Asia",
-      "feed": "Nikkei Asia",
-      "pub_iso": null,
-      "pub_ts": 0,
-      "theme": "ai",
-      "sub_theme": "ai_infra",
-      "theme_score": 10,
-      "region": "asia",
-      "impact": 5
-    },
-    {
-      "id": "50b1ba5ef580",
-      "title": "Nvidia, Kioxia team on AI server memory as alternative to South Korean chips",
-      "summary": "",
-      "link": "https://asia.nikkei.com/business/tech/semiconductors/nvidia-kioxia-team-on-ai-server-memory-as-alternative-to-south-korean-chips",
-      "publisher": "Nikkei Asia",
-      "feed": "Nikkei Asia",
-      "pub_iso": null,
-      "pub_ts": 0,
-      "theme": "ai",
-      "sub_theme": "ai_chips",
-      "theme_score": 10,
-      "region": "asia",
-      "impact": 5
-    },
-    {
-      "id": "4e028aef8205",
-      "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines",
-      "summary": "Thailand is set to issue a ban on Monday on exports of chemicals used in rare-earth mining in Myanmar, after elevated arsenic levels in rivers in the north raised a public health alarm.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/thailand-to-ban-export-of-chemicals-to-myanmar-rare-earth-mines",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Tech",
-      "pub_iso": "2026-11-28T09:38:43+00:00",
-      "pub_ts": 1795858723.0,
+      "id": "c24148c00137",
+      "title": "Albanese under pressure after Labor wiped out in Australian state election",
+      "summary": "Result in Victoria makes 36-year-old Liberal leader Jess Wilson country’s first ‘millennial’ premier",
+      "link": "https://www.ft.com/content/a8910dd0-d765-4038-bce2-abc997571eee?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT World",
+      "pub_iso": "2026-11-29T06:23:41+00:00",
+      "pub_ts": 1795933421.0,
       "theme": "tech",
       "sub_theme": "consumer_tech",
       "theme_score": 3,
@@ -841,89 +1248,44 @@
       "impact": 4
     },
     {
-      "id": "1f13dc179f3c",
-      "title": "Australia’s Center-Right Coalition Routs Labor in Victoria",
-      "summary": "Australia’s Liberal-National coalition won control of Victoria state, wiping out a deeply unpopular Labor government after 12 years of rule.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/liberal-nationals-set-to-win-australia-s-victoria-in-labor-rout",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-28T09:07:25+00:00",
-      "pub_ts": 1795856845.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 4
-    },
-    {
-      "id": "ee9e63a977d0",
-      "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-      "summary": "With just over a week to go, Gadi Eisenkot is within striking distance of a coalition breakthrough that could secure him a parliamentary majority and loosen Benjamin Netanyahu’s three-decade grip on Israeli politics.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Mkts",
-      "pub_iso": "2026-11-28T09:00:00+00:00",
-      "pub_ts": 1795856400.0,
-      "theme": "geopolitics",
-      "sub_theme": "iran_war",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 4
-    },
-    {
-      "id": "ff11d5b7f484",
-      "title": "Chinese heavy-machinery giants XCMG, Sany deploy driverless, electric fleets in global push",
-      "summary": "China’s two largest construction machinery makers, XCMG and Sany, have doubled down on automation technologies to expand their overseas sales in an effort to disrupt the global pecking order. Banking on China’s complete supply chain and technological advancements in robotics, both industrial juggernauts could produce driverless, fully electric fleets used in mining and construction to take on the ",
-      "link": "https://www.scmp.com/business/china-business/article/3376048/chinese-heavy-machinery-giants-xcmg-sany-deploy-driverless-electric-fleets-global-push",
+      "id": "a9c2712a5c09",
+      "title": "Finance executives are driving Hong Kong’s luxury homes market. Can it last?",
+      "summary": "Hong Kong’s growing pool of finance executives is helping support the luxury homes market, particularly in the leasing segment, although analysts are divided over whether demand can be sustained next year amid tighter capital control measures from Beijing. Assets managed by the city’s financial sector surged 20 per cent to HK$42.2 trillion (US$5.4 trillion) in 2025, according to the Securities and",
+      "link": "https://www.scmp.com/business/article/3375997/finance-executives-are-driving-hong-kongs-luxury-homes-market-can-it-last",
       "publisher": "SCMP",
       "feed": "SCMP Business",
-      "pub_iso": "2026-11-28T07:00:10+00:00",
-      "pub_ts": 1795849210.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 4
-    },
-    {
-      "id": "0a907d2a5ddc",
-      "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain",
-      "summary": "India’s banking regulator is stepping up scrutiny of the nation’s $247 billion gold-loan sector as a sharp drop in bullion prices erodes the collateral that lenders demand from borrowers, according to people familiar with the matter.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/rbi-steps-up-gold-loan-scrutiny-as-bullion-rout-signals-strain",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Mkts",
-      "pub_iso": "2026-11-28T06:39:08+00:00",
-      "pub_ts": 1795847948.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 4
-    },
-    {
-      "id": "faf586d57ff3",
-      "title": "England’s post-Brexit fishing windfall swept up by Dutch tycoon",
-      "summary": "Smaller operators initially won a quarter of quotas, but their share dwindled to less than 1 per cent in 2025",
-      "link": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Home",
-      "pub_iso": "2026-11-28T05:00:41+00:00",
-      "pub_ts": 1795842041.0,
-      "theme": "sustainability",
+      "pub_iso": "2026-11-29T06:00:14+00:00",
+      "pub_ts": 1795932014.0,
+      "theme": "rates",
       "sub_theme": null,
       "theme_score": 3,
       "region": "us",
       "impact": 4
     },
     {
-      "id": "b613ff00172d",
-      "title": "What’s really behind the sex recession?",
-      "summary": "As young people struggle to navigate relationships, we might be looking at a lack of opportunity rather than libido",
-      "link": "https://www.ft.com/content/2771d3f4-f6c3-4a50-a8e7-24e0fa919648?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT World",
-      "pub_iso": "2026-11-28T05:00:32+00:00",
-      "pub_ts": 1795842032.0,
+      "id": "40ff7605e037",
+      "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+      "summary": "Health-tech companies and hospitals are using AI to build staff schedules and cut the time clinicians spend on paperwork.",
+      "link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-29T06:00:02+00:00",
+      "pub_ts": 1795932002.0,
+      "theme": "ai",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "us",
+      "impact": 4
+    },
+    {
+      "id": "5c23ec54095b",
+      "title": "K-beauty’s global boom draws investors — but can the growth last?",
+      "summary": "From snail mucin to salmon DNA, K-beauty has become a global superstar, and U.S. investors are testing whether the viral boom is worth cashing in on.",
+      "link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-29T06:00:02+00:00",
+      "pub_ts": 1795932002.0,
       "theme": "macro",
       "sub_theme": "growth_gdp",
       "theme_score": 3,
@@ -931,14 +1293,14 @@
       "impact": 4
     },
     {
-      "id": "2f5315ccae23",
-      "title": "AI agents are coming for big business",
-      "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
-      "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
+      "id": "654626c6c114",
+      "title": "AI disruption prompts US law firms to delay private equity deals",
+      "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
+      "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
       "publisher": "FT",
       "feed": "FT Home",
-      "pub_iso": "2026-11-28T05:00:14+00:00",
-      "pub_ts": 1795842014.0,
+      "pub_iso": "2026-11-29T05:01:08+00:00",
+      "pub_ts": 1795928468.0,
       "theme": "ai",
       "sub_theme": null,
       "theme_score": 3,
@@ -946,48 +1308,138 @@
       "impact": 4
     },
     {
-      "id": "923cf8cc8b38",
-      "title": "Taiwan Ruling Party Flips Key City in Decade-Best Local Vote",
-      "summary": "Taiwan’s ruling Democratic Progressive Party made sweeping gains in tightly fought local elections, giving President Lai Ching-te a welcome boost ahead of the 2028 presidential race even as it failed to break the opposition Kuomintang’s grip on Taipei.",
-      "link": "https://www.bloomberg.com/news/articles/2026-11-28/taiwan-goes-to-polls-in-tight-local-elections-as-china-watches",
-      "publisher": "Bloomberg",
-      "feed": "Bloomberg Pol",
-      "pub_iso": "2026-11-28T00:20:10+00:00",
-      "pub_ts": 1795825210.0,
-      "theme": "geopolitics",
-      "sub_theme": "us_china",
-      "theme_score": 5,
-      "region": "asia",
-      "impact": 4
-    },
-    {
-      "id": "c58055f1e11a",
-      "title": "The ‘diehard separatist’ shaking up Taipei’s election",
-      "summary": "Local polls across Taiwan are a test of support for the governing DPP ahead of crucial presidential vote in 2028",
-      "link": "https://www.ft.com/content/1953fdc7-b061-4a0c-86c5-5ffd00ebcec4?syn-25a6b1a6=1",
+      "id": "07e6c5864866",
+      "title": "UK housebuilders embark on share buyback spree",
+      "summary": "Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence",
+      "link": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1",
       "publisher": "FT",
-      "feed": "FT World",
-      "pub_iso": "2026-11-27T23:50:03+00:00",
-      "pub_ts": 1795823403.0,
+      "feed": "FT Markets",
+      "pub_iso": "2026-11-29T05:00:18+00:00",
+      "pub_ts": 1795928418.0,
+      "theme": "macro",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "eu",
+      "impact": 4
+    },
+    {
+      "id": "c4edce2c84aa",
+      "title": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+      "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
+      "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Home",
+      "pub_iso": "2026-11-29T05:00:11+00:00",
+      "pub_ts": 1795928411.0,
+      "theme": "ai",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "eu",
+      "impact": 4
+    },
+    {
+      "id": "f9b90a461acc",
+      "title": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+      "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
+      "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+      "publisher": "FT",
+      "feed": "FT Markets",
+      "pub_iso": "2026-11-29T05:00:11+00:00",
+      "pub_ts": 1795928411.0,
+      "theme": "geopolitics",
+      "sub_theme": "ukraine_russia",
+      "theme_score": 3,
+      "region": "eu",
+      "impact": 4
+    },
+    {
+      "id": "1af30e73618d",
+      "title": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+      "summary": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
+      "link": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Companies",
+      "pub_iso": "2026-11-29T05:00:11+00:00",
+      "pub_ts": 1795928411.0,
+      "theme": "sustainability",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "us",
+      "impact": 4
+    },
+    {
+      "id": "5238d39ef7fe",
+      "title": "‘Get on the AI train or get hit by it’: The chase is on for a UK productivity revival",
+      "summary": "Spending on software and research is part of a broader jump in corporate investment that has wrongfooted economists and stoked longer-term hopes of a productivity revival",
+      "link": "https://www.ft.com/content/1c6c31d9-8d0f-41bb-87d7-0d86bd04bae3?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Companies",
+      "pub_iso": "2026-11-29T05:00:11+00:00",
+      "pub_ts": 1795928411.0,
+      "theme": "ai",
+      "sub_theme": null,
+      "theme_score": 3,
+      "region": "eu",
+      "impact": 4
+    },
+    {
+      "id": "f89bba67d60f",
+      "title": "Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand",
+      "summary": "Watchdog says it will pursue allegations of ‘abuse of power’ despite suffering court defeats in other cases involving similar charges",
+      "link": "https://www.ft.com/content/987572c0-a07e-42ec-840c-bfb4511ce0d5?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Companies",
+      "pub_iso": "2026-11-29T05:00:11+00:00",
+      "pub_ts": 1795928411.0,
+      "theme": "tech",
+      "sub_theme": "consumer_tech",
+      "theme_score": 3,
+      "region": "us",
+      "impact": 4
+    },
+    {
+      "id": "3c2b5dd11875",
+      "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+      "summary": "A cryptocurrency tied to the Trump family-backed World Liberty Financial has lost more than half of its value over the past day.",
+      "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+      "publisher": "CNBC",
+      "feed": "CNBC Top",
+      "pub_iso": "2026-11-28T21:25:53+00:00",
+      "pub_ts": 1795901153.0,
+      "theme": "tech",
+      "sub_theme": "crypto",
+      "theme_score": 4,
+      "region": "us",
+      "impact": 4
+    },
+    {
+      "id": "c93130d1caa9",
+      "title": "The Russian billionaire with a secret stake in Tether",
+      "summary": "Little-known venture capitalist Vitaly Bezrodnykh was an early investor in the private crypto giant",
+      "link": "https://www.ft.com/content/260cdf2f-f878-4b00-9ea3-5253d7697d13?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Markets",
+      "pub_iso": "2026-11-28T17:00:05+00:00",
+      "pub_ts": 1795885205.0,
+      "theme": "tech",
+      "sub_theme": "crypto",
+      "theme_score": 4,
+      "region": "us",
+      "impact": 4
+    },
+    {
+      "id": "c92b2f812d9e",
+      "title": "Taiwan's party chairs are the big local election winners",
+      "summary": "",
+      "link": "https://asia.nikkei.com/opinion/taiwan-s-party-chairs-are-the-big-local-election-winners",
+      "publisher": "Nikkei Asia",
+      "feed": "Nikkei Asia",
+      "pub_iso": null,
+      "pub_ts": 0,
       "theme": "geopolitics",
       "sub_theme": "us_china",
       "theme_score": 5,
       "region": "asia",
-      "impact": 4
-    },
-    {
-      "id": "f0bd520a7d9a",
-      "title": "Will new energy fixes cost more in January?",
-      "summary": "Energy bills will soar by 26% for millions of households in January after a surge in gas prices sparked by the Iran war.",
-      "link": "https://www.bbc.co.uk/news/videos/cwjd7y4jk581o?at_medium=RSS&at_campaign=rss",
-      "publisher": "BBC",
-      "feed": "BBC Business",
-      "pub_iso": "2026-11-27T16:05:32+00:00",
-      "pub_ts": 1795795532.0,
-      "theme": "geopolitics",
-      "sub_theme": "iran_war",
-      "theme_score": 5,
-      "region": "eu",
       "impact": 4
     },
     {
@@ -1036,44 +1488,44 @@
       "impact": 4
     },
     {
-      "id": "0ac6a2e6d271",
-      "title": "Taiwan weathers wave of cyberattacks ahead of Saturday's elections",
+      "id": "60f107251be7",
+      "title": "China’s green energy trading revolution",
+      "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
+      "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Companies",
+      "pub_iso": "2026-11-29T01:16:40+00:00",
+      "pub_ts": 1795915000.0,
+      "theme": "sustainability",
+      "sub_theme": "renewables",
+      "theme_score": 3,
+      "region": "asia",
+      "impact": 3
+    },
+    {
+      "id": "8864c1e6f052",
+      "title": "UK Department for Work and Pensions hit by cyber attack",
+      "summary": "Agency says it has taken most of its online services down while it investigates",
+      "link": "https://www.ft.com/content/59a87442-51ad-47b7-ba11-e36876456fd4?syn-25a6b1a6=1",
+      "publisher": "FT",
+      "feed": "FT Companies",
+      "pub_iso": "2026-11-28T17:33:49+00:00",
+      "pub_ts": 1795887229.0,
+      "theme": "tech",
+      "sub_theme": "cyber",
+      "theme_score": 3,
+      "region": "eu",
+      "impact": 3
+    },
+    {
+      "id": "e71512b3e319",
+      "title": "Rodrigo Duterte's trial to begin at ICC over drug war killings",
       "summary": "",
-      "link": "https://asia.nikkei.com/spotlight/cybersecurity/taiwan-weathers-wave-of-cyberattacks-ahead-of-saturday-s-elections",
+      "link": "https://asia.nikkei.com/politics/rodrigo-duterte-s-trial-to-begin-at-icc-over-drug-war-killings",
       "publisher": "Nikkei Asia",
       "feed": "Nikkei Asia",
       "pub_iso": null,
       "pub_ts": 0,
-      "theme": "geopolitics",
-      "sub_theme": "us_china",
-      "theme_score": 5,
-      "region": "asia",
-      "impact": 4
-    },
-    {
-      "id": "599bc1916279",
-      "title": "Copper thieves prey on Japan’s ancient shrines in AI frenzy",
-      "summary": "Priests forced to abandon tradition and favour cheaper steel to repair roofs",
-      "link": "https://www.ft.com/content/98b72508-3d41-4f03-9a9a-bfb345e3a902?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Markets",
-      "pub_iso": "2026-11-28T01:01:26+00:00",
-      "pub_ts": 1795827686.0,
-      "theme": "ai",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 3
-    },
-    {
-      "id": "d2aded508294",
-      "title": "As convenience stores face pressure, 7-Eleven set to open largest China outlet in Kunming",
-      "summary": "Convenience store giant 7-Eleven is expected to open its biggest outlet in China in Kunming, the capital of southwestern Yunnan province, next month. About 20 times larger than one of its regular shops, the 1,800 square metre (19,375 square foot) 7-Market store near the Dianchi Convention and Exhibition Centre will sell fresh food, coffee, daily essentials and imported products, said Third Eye on ",
-      "link": "https://www.scmp.com/business/companies/article/3376061/convenience-stores-face-pressure-7-eleven-set-open-largest-china-outlet-kunming",
-      "publisher": "SCMP",
-      "feed": "SCMP Business",
-      "pub_iso": "2026-11-28T01:00:08+00:00",
-      "pub_ts": 1795827608.0,
       "theme": "tech",
       "sub_theme": "consumer_tech",
       "theme_score": 3,
@@ -1081,168 +1533,33 @@
       "impact": 3
     },
     {
-      "id": "0f4f0a882cbf",
-      "title": "The Chinese car champion turning to police and nurse robots",
-      "summary": "Jaecoo owner Chery tries to make up lost ground after coming late to EV revolution",
-      "link": "https://www.ft.com/content/f83dd2dc-f51e-4151-9139-cf1918eb9d0a?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Companies",
-      "pub_iso": "2026-11-28T01:00:07+00:00",
-      "pub_ts": 1795827607.0,
-      "theme": "sustainability",
-      "sub_theme": "ev_transport",
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 3
-    },
-    {
-      "id": "11e7f8c9eebe",
-      "title": "South Africa’s credit rating upgraded after years of economic stagnation",
-      "summary": "S&P says Pretoria’s ‘fiscal performance has consistently outperformed budget targets’",
-      "link": "https://www.ft.com/content/892ffe2f-1641-4e3d-b0d6-2693ca15cc95?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT World",
-      "pub_iso": "2026-11-27T23:13:58+00:00",
-      "pub_ts": 1795821238.0,
+      "id": "f3cabe8df84e",
+      "title": "'Plan B' spreads as countries hedge against great-power deals",
+      "summary": "",
+      "link": "https://asia.nikkei.com/spotlight/comment/plan-b-spreads-as-countries-hedge-against-great-power-deals",
+      "publisher": "Nikkei Asia",
+      "feed": "Nikkei Asia",
+      "pub_iso": null,
+      "pub_ts": 0,
       "theme": "rates",
       "sub_theme": "credit",
       "theme_score": 3,
-      "region": "us",
+      "region": "asia",
       "impact": 3
     },
     {
-      "id": "2832b0c1df7d",
-      "title": "Inflation has shoppers hunting for value. That bodes well for Black Friday",
-      "summary": "Even as consumers face macroeconomic headwinds, retailers are expecting robust holiday spending through Black Friday and beyond.",
-      "link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-27T22:00:57+00:00",
-      "pub_ts": 1795816857.0,
-      "theme": "macro",
-      "sub_theme": "inflation",
+      "id": "543533fd0297",
+      "title": "Japan's tourist boom does not spread far from Tokyo, Osaka, Hokkaido",
+      "summary": "",
+      "link": "https://asia.nikkei.com/spotlight/datawatch/japan-s-tourist-boom-does-not-spread-far-from-tokyo-osaka-hokkaido",
+      "publisher": "Nikkei Asia",
+      "feed": "Nikkei Asia",
+      "pub_iso": null,
+      "pub_ts": 0,
+      "theme": "rates",
+      "sub_theme": "credit",
       "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "dade96daef56",
-      "title": "US tech stocks rise in latest market swing",
-      "summary": "All-powerful AI trade has been eclipsed by wild moves in a market struggling to price future earnings",
-      "link": "https://www.ft.com/content/b80e6259-dca8-4da3-962d-402106a3cd81?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Markets",
-      "pub_iso": "2026-11-27T20:08:09+00:00",
-      "pub_ts": 1795810089.0,
-      "theme": "ai",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "da8800c2838f",
-      "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
-      "summary": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
-      "link": "https://www.cnbc.com/investingclub/2026/11/27/jensen-huangs-return-did-little-to-ease-ai-jitters-we-bought-on-weakness.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-27T18:46:20+00:00",
-      "pub_ts": 1795805180.0,
-      "theme": "ai",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "3882725e8be7",
-      "title": "Trump’s Nvidia intervention has a cost for US stocks",
-      "summary": "Political meddling has already rubbed some of the gloss off the dollar and US Treasuries. Now it is hitting equities",
-      "link": "https://www.ft.com/content/3318a827-bf20-4826-947d-9327381c3c10?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Markets",
-      "pub_iso": "2026-11-27T18:26:25+00:00",
-      "pub_ts": 1795803985.0,
-      "theme": "ai",
-      "sub_theme": "ai_chips",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "e9e46b91ba40",
-      "title": "SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations",
-      "summary": "SpaceX shares jumped in trading Friday after Elon Musk said on X that he would donate shares to American children every year.",
-      "link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-      "publisher": "CNBC",
-      "feed": "CNBC Top",
-      "pub_iso": "2026-11-27T18:24:06+00:00",
-      "pub_ts": 1795803846.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "2ce59d92709e",
-      "title": "AI and the decryption nightmare",
-      "summary": "New breakthroughs call for faster upgrades to security, not panic",
-      "link": "https://www.ft.com/content/4114d053-de5e-46a5-8b46-758726abdcb7?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Markets",
-      "pub_iso": "2026-11-27T18:18:27+00:00",
-      "pub_ts": 1795803507.0,
-      "theme": "ai",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "423b6b3072b3",
-      "title": "Can AI crack encryption?",
-      "summary": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce",
-      "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Markets",
-      "pub_iso": "2026-11-27T18:16:51+00:00",
-      "pub_ts": 1795803411.0,
-      "theme": "ai",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "2fd9e3b674af",
-      "title": "Directors’ Deals: M&S chief offloads shares after they hit multiyear peak",
-      "summary": "£4mn sale follows encouraging interim results",
-      "link": "https://www.ft.com/content/ca9f958e-40a4-4fc4-b300-866343f9228f",
-      "publisher": "FT",
-      "feed": "FT Companies",
-      "pub_iso": "2026-11-27T18:00:05+00:00",
-      "pub_ts": 1795802405.0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "afe55d58a630",
-      "title": "Wave of cyber incidents rattles western economies",
-      "summary": "UK Department for Work and Pensions, Fifa and the US Treasury among institutions hit by outages as concerns grow over threat from AI",
-      "link": "https://www.ft.com/content/6ab1172b-4f27-49f5-ad53-b384df82da77?syn-25a6b1a6=1",
-      "publisher": "FT",
-      "feed": "FT Companies",
-      "pub_iso": "2026-11-27T16:19:21+00:00",
-      "pub_ts": 1795796361.0,
-      "theme": "ai",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "us",
+      "region": "asia",
       "impact": 3
     },
     {
@@ -1366,21 +1683,6 @@
       "impact": 3
     },
     {
-      "id": "977ffdec2597",
-      "title": "Linear thinking: Can Japan's fastest train speed up inland economies?",
-      "summary": "",
-      "link": "https://asia.nikkei.com/spotlight/big-in-asia/linear-thinking-can-japan-s-fastest-train-speed-up-inland-economies",
-      "publisher": "Nikkei Asia",
-      "feed": "Nikkei Asia",
-      "pub_iso": null,
-      "pub_ts": 0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 3
-    },
-    {
       "id": "f93b24333f67",
       "title": "Itochu poised for Southeast Asian cloud services growth with Malaysia deal",
       "summary": "",
@@ -1408,21 +1710,6 @@
       "sub_theme": "ev_transport",
       "theme_score": 3,
       "region": "asia",
-      "impact": 3
-    },
-    {
-      "id": "1bf9c0a1b96f",
-      "title": "Trump's 'double Kissinger' can reduce global nuclear risks",
-      "summary": "",
-      "link": "https://asia.nikkei.com/opinion/trump-s-double-kissinger-can-reduce-global-nuclear-risks",
-      "publisher": "Nikkei Asia",
-      "feed": "Nikkei Asia",
-      "pub_iso": null,
-      "pub_ts": 0,
-      "theme": "tech",
-      "sub_theme": "consumer_tech",
-      "theme_score": 3,
-      "region": "us",
       "impact": 3
     },
     {
@@ -1454,59 +1741,9 @@
       "theme_score": 3,
       "region": "asia",
       "impact": 3
-    },
-    {
-      "id": "f3c1ce0c19b6",
-      "title": "Trump-Xi summits unlikely to solve China's rare-earth licensing maze",
-      "summary": "",
-      "link": "https://asia.nikkei.com/opinion/trump-xi-summits-unlikely-to-solve-china-s-rare-earth-licensing-maze",
-      "publisher": "Nikkei Asia",
-      "feed": "Nikkei Asia",
-      "pub_iso": null,
-      "pub_ts": 0,
-      "theme": "geopolitics",
-      "sub_theme": "us_china",
-      "theme_score": 3,
-      "region": "us",
-      "impact": 3
-    },
-    {
-      "id": "0bbb300a7b86",
-      "title": "AI firms with poor safeguards face inspections under Japan draft law",
-      "summary": "",
-      "link": "https://asia.nikkei.com/business/technology/artificial-intelligence/ai-firms-with-poor-safeguards-face-inspections-under-japan-draft-law",
-      "publisher": "Nikkei Asia",
-      "feed": "Nikkei Asia",
-      "pub_iso": null,
-      "pub_ts": 0,
-      "theme": "ai",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 3
-    },
-    {
-      "id": "3b651bf5d69a",
-      "title": "China made Shenzhen a showcase for tech prowess at APEC summit",
-      "summary": "",
-      "link": "https://asia.nikkei.com/techasia/china-made-shenzhen-a-showcase-for-tech-prowess-at-apec-summit",
-      "publisher": "Nikkei Asia",
-      "feed": "Nikkei Asia",
-      "pub_iso": null,
-      "pub_ts": 0,
-      "theme": "geopolitics",
-      "sub_theme": null,
-      "theme_score": 3,
-      "region": "asia",
-      "impact": 3
     }
   ],
   "links": [
-    {
-      "from": "consumer_tech",
-      "to": "us_china",
-      "weight": 16
-    },
     {
       "from": "consumer_tech",
       "to": "ai_other",
@@ -1514,28 +1751,68 @@
     },
     {
       "from": "consumer_tech",
-      "to": "iran_war",
+      "to": "us_china",
       "weight": 14
     },
     {
       "from": "consumer_tech",
-      "to": "ev_transport",
-      "weight": 8
+      "to": "growth_gdp",
+      "weight": 18
     },
     {
       "from": "consumer_tech",
-      "to": "growth_gdp",
+      "to": "rates_other",
+      "weight": 22
+    },
+    {
+      "from": "consumer_tech",
+      "to": "ai_chips",
+      "weight": 10
+    },
+    {
+      "from": "consumer_tech",
+      "to": "iran_war",
+      "weight": 15
+    },
+    {
+      "from": "consumer_tech",
+      "to": "elections",
+      "weight": 24
+    },
+    {
+      "from": "consumer_tech",
+      "to": "cyber",
+      "weight": 17
+    },
+    {
+      "from": "consumer_tech",
+      "to": "ev_transport",
       "weight": 5
     },
     {
       "from": "consumer_tech",
+      "to": "geopolitics_other",
+      "weight": 10
+    },
+    {
+      "from": "consumer_tech",
+      "to": "inflation",
+      "weight": 9
+    },
+    {
+      "from": "consumer_tech",
       "to": "credit",
-      "weight": 8
+      "weight": 6
     },
     {
       "from": "consumer_tech",
       "to": "macro_other",
-      "weight": 8
+      "weight": 7
+    },
+    {
+      "from": "consumer_tech",
+      "to": "ai_infra",
+      "weight": 11
     },
     {
       "from": "consumer_tech",
@@ -1544,108 +1821,248 @@
     },
     {
       "from": "consumer_tech",
-      "to": "ai_infra",
-      "weight": 5
+      "to": "boj_pboc",
+      "weight": 6
     },
     {
       "from": "consumer_tech",
-      "to": "rates_other",
-      "weight": 8
-    },
-    {
-      "from": "consumer_tech",
-      "to": "ai_models",
-      "weight": 5
-    },
-    {
-      "from": "consumer_tech",
-      "to": "inflation",
+      "to": "tech_other",
       "weight": 4
     },
     {
       "from": "consumer_tech",
-      "to": "geopolitics_other",
-      "weight": 5
+      "to": "fed",
+      "weight": 6
     },
     {
-      "from": "us_china",
-      "to": "ai_other",
+      "from": "consumer_tech",
+      "to": "tariffs",
+      "weight": 7
+    },
+    {
+      "from": "consumer_tech",
+      "to": "renewables",
+      "weight": 4
+    },
+    {
+      "from": "ai_other",
+      "to": "us_china",
+      "weight": 6
+    },
+    {
+      "from": "ai_other",
+      "to": "growth_gdp",
       "weight": 10
     },
     {
-      "from": "us_china",
-      "to": "iran_war",
-      "weight": 4
+      "from": "ai_other",
+      "to": "rates_other",
+      "weight": 7
     },
     {
-      "from": "us_china",
-      "to": "credit",
-      "weight": 5
-    },
-    {
-      "from": "us_china",
-      "to": "macro_other",
-      "weight": 6
-    },
-    {
-      "from": "us_china",
-      "to": "ai_infra",
-      "weight": 5
+      "from": "ai_other",
+      "to": "ai_chips",
+      "weight": 9
     },
     {
       "from": "ai_other",
       "to": "iran_war",
-      "weight": 6
-    },
-    {
-      "from": "ai_other",
-      "to": "ev_transport",
-      "weight": 6
-    },
-    {
-      "from": "ai_other",
-      "to": "credit",
       "weight": 5
     },
     {
       "from": "ai_other",
-      "to": "crypto",
-      "weight": 4
-    },
-    {
-      "from": "ai_other",
-      "to": "ai_models",
-      "weight": 5
-    },
-    {
-      "from": "ai_other",
-      "to": "inflation",
+      "to": "elections",
       "weight": 6
     },
     {
       "from": "ai_other",
       "to": "cyber",
-      "weight": 5
+      "weight": 4
     },
     {
       "from": "ai_other",
-      "to": "ai_apps",
+      "to": "geopolitics_other",
       "weight": 6
     },
     {
-      "from": "iran_war",
+      "from": "ai_other",
+      "to": "inflation",
+      "weight": 6
+    },
+    {
+      "from": "ai_other",
+      "to": "credit",
+      "weight": 4
+    },
+    {
+      "from": "ai_other",
+      "to": "macro_other",
+      "weight": 4
+    },
+    {
+      "from": "ai_other",
+      "to": "ai_infra",
+      "weight": 7
+    },
+    {
+      "from": "ai_other",
       "to": "crypto",
       "weight": 4
     },
     {
-      "from": "credit",
-      "to": "ai_apps",
+      "from": "ai_other",
+      "to": "tech_other",
+      "weight": 7
+    },
+    {
+      "from": "ai_other",
+      "to": "tariffs",
+      "weight": 5
+    },
+    {
+      "from": "us_china",
+      "to": "ai_chips",
+      "weight": 4
+    },
+    {
+      "from": "us_china",
+      "to": "cyber",
+      "weight": 5
+    },
+    {
+      "from": "us_china",
+      "to": "ai_infra",
+      "weight": 5
+    },
+    {
+      "from": "growth_gdp",
+      "to": "rates_other",
+      "weight": 7
+    },
+    {
+      "from": "growth_gdp",
+      "to": "ai_chips",
+      "weight": 4
+    },
+    {
+      "from": "growth_gdp",
+      "to": "cyber",
+      "weight": 6
+    },
+    {
+      "from": "growth_gdp",
+      "to": "inflation",
+      "weight": 4
+    },
+    {
+      "from": "rates_other",
+      "to": "ai_chips",
+      "weight": 6
+    },
+    {
+      "from": "rates_other",
+      "to": "cyber",
+      "weight": 4
+    },
+    {
+      "from": "rates_other",
+      "to": "inflation",
+      "weight": 10
+    },
+    {
+      "from": "rates_other",
+      "to": "macro_other",
+      "weight": 4
+    },
+    {
+      "from": "rates_other",
+      "to": "boj_pboc",
+      "weight": 6
+    },
+    {
+      "from": "rates_other",
+      "to": "fed",
+      "weight": 7
+    },
+    {
+      "from": "ai_chips",
+      "to": "elections",
+      "weight": 4
+    },
+    {
+      "from": "ai_chips",
+      "to": "inflation",
+      "weight": 4
+    },
+    {
+      "from": "ai_chips",
+      "to": "ai_infra",
+      "weight": 9
+    },
+    {
+      "from": "ai_chips",
+      "to": "tariffs",
+      "weight": 4
+    },
+    {
+      "from": "iran_war",
+      "to": "elections",
+      "weight": 4
+    },
+    {
+      "from": "iran_war",
+      "to": "geopolitics_other",
+      "weight": 4
+    },
+    {
+      "from": "iran_war",
+      "to": "ai_infra",
+      "weight": 4
+    },
+    {
+      "from": "elections",
+      "to": "cyber",
+      "weight": 6
+    },
+    {
+      "from": "elections",
+      "to": "ai_infra",
+      "weight": 5
+    },
+    {
+      "from": "cyber",
+      "to": "ai_infra",
+      "weight": 4
+    },
+    {
+      "from": "cyber",
+      "to": "boj_pboc",
+      "weight": 4
+    },
+    {
+      "from": "geopolitics_other",
+      "to": "tech_other",
+      "weight": 4
+    },
+    {
+      "from": "geopolitics_other",
+      "to": "tariffs",
       "weight": 4
     },
     {
       "from": "inflation",
-      "to": "ai_apps",
+      "to": "macro_other",
       "weight": 5
+    },
+    {
+      "from": "inflation",
+      "to": "boj_pboc",
+      "weight": 4
+    },
+    {
+      "from": "ai_infra",
+      "to": "tariffs",
+      "weight": 7
     }
   ],
   "markets": [
@@ -1688,27 +2105,27 @@
     {
       "ticker": "^N225",
       "name": "Nikkei 225",
-      "price": 58711.1094,
-      "prev_close": 57499.1602,
-      "change_pct": 2.108,
+      "price": 59824.9102,
+      "prev_close": 58711.1094,
+      "change_pct": 1.897,
       "unit": "price",
       "group": "equities"
     },
     {
       "ticker": "^HSI",
       "name": "Hang Seng",
-      "price": 22694.7695,
-      "prev_close": 22226.8809,
-      "change_pct": 2.105,
+      "price": 22870.7402,
+      "prev_close": 22694.7695,
+      "change_pct": 0.775,
       "unit": "price",
       "group": "equities"
     },
     {
       "ticker": "^STI",
       "name": "Straits Times",
-      "price": 4995.23,
-      "prev_close": 4962.6401,
-      "change_pct": 0.657,
+      "price": 5016.2998,
+      "prev_close": 4995.23,
+      "change_pct": 0.422,
       "unit": "price",
       "group": "equities"
     },
@@ -1724,82 +2141,82 @@
     {
       "ticker": "GC=F",
       "name": "Gold",
-      "price": 3639.6001,
-      "prev_close": 3535.8,
-      "change_pct": 2.936,
+      "price": 3696.7,
+      "prev_close": 3639.6001,
+      "change_pct": 1.569,
       "unit": "price",
       "group": "commod"
     },
     {
       "ticker": "BZ=F",
       "name": "Brent",
-      "price": 95.44,
-      "prev_close": 94.61,
-      "change_pct": 0.877,
+      "price": 91.74,
+      "prev_close": 95.44,
+      "change_pct": -3.877,
       "unit": "price",
       "group": "commod"
     },
     {
       "ticker": "CL=F",
       "name": "WTI",
-      "price": 83.08,
-      "prev_close": 83.68,
-      "change_pct": -0.717,
+      "price": 84.05,
+      "prev_close": 83.08,
+      "change_pct": 1.168,
       "unit": "price",
       "group": "commod"
     },
     {
       "ticker": "DX-Y.NYB",
       "name": "DXY",
-      "price": 104.01,
-      "prev_close": 103.67,
-      "change_pct": 0.328,
+      "price": 104.164,
+      "prev_close": 104.01,
+      "change_pct": 0.148,
       "unit": "price",
       "group": "fx"
     },
     {
       "ticker": "JPY=X",
       "name": "USD/JPY",
-      "price": 159.515,
+      "price": 159.445,
       "prev_close": 159.281,
-      "change_pct": 0.147,
+      "change_pct": 0.103,
       "unit": "price",
       "group": "fx"
     },
     {
       "ticker": "BTC-USD",
       "name": "Bitcoin",
-      "price": 59265.9492,
-      "prev_close": 59866.3711,
-      "change_pct": -1.003,
+      "price": 60186.5781,
+      "prev_close": 59321.4219,
+      "change_pct": 1.458,
       "unit": "price",
       "group": "crypto"
     }
   ],
   "stats": {
-    "total_stories": 79,
-    "total_bubbles": 23,
-    "total_links": 29,
+    "total_stories": 93,
+    "total_bubbles": 25,
+    "total_links": 64,
     "by_theme": {
-      "geopolitics": 23,
-      "tech": 18,
-      "sustainability": 8,
-      "macro": 8,
-      "ai": 17,
-      "rates": 5
+      "rates": 12,
+      "geopolitics": 20,
+      "ai": 15,
+      "macro": 13,
+      "tech": 25,
+      "sustainability": 8
     },
     "by_region": {
-      "asia": 35,
-      "us": 39,
-      "eu": 5
+      "asia": 37,
+      "us": 43,
+      "eu": 13
     },
     "by_publisher": {
-      "FT": 22,
-      "Bloomberg": 20,
+      "Bloomberg": 30,
       "CNBC": 10,
-      "Nikkei Asia": 24,
-      "SCMP": 2,
-      "BBC": 1
+      "SCMP": 6,
+      "FT": 25,
+      "BBC": 1,
+      "Nikkei Asia": 21
     },
     "feeds_active": 19,
     "feeds_total": 21
